@@ -1,0 +1,13 @@
+services:
+  ai-app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Här lägger vi till 'host.' och port ':11434' för att nå din Mac
+      - OLLAMA_HOST=http://docker.internal
+    volumes:
+      - ./db:/app/db
+      - ./data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

@@ -1,0 +1,27 @@
+[project]
+name = "basic-stack"
+version = "0.1.0"
+package-mode = false 
+description = ""
+authors = [
+    {name = "emeliechandni",email = "emelie.jutvik@consid.se"}
+]
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "fastapi (>=0.135.3,<0.136.0)",
+    "uvicorn (>=0.44.0,<0.45.0)",
+    "langchain (>=1.2.15,<2.0.0)",
+    "langchain-community (>=0.4.1,<0.5.0)",
+    "langchain-chroma (>=1.1.0,<2.0.0)",
+    "langchain-ollama (>=1.1.0,<2.0.0)",
+    "pydantic (>=2.13.1,<3.0.0)",
+    "langchain-openai (>=1.1.13,<2.0.0)",
+    "langchain-text-splitters (>=1.1.1,<2.0.0)",
+    "langchain-core (>=1.2.30,<2.0.0)",
+    "pypdf (>=6.10.2,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

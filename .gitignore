@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# --- Poetry ---
+# Vi vill ha pyproject.toml och poetry.lock i Git, 
+# men inte den lokala konfigurationen
+.secrets.toml
+
+# --- AI & Databaser (Viktigt!) ---
+# Vi checkar aldrig in själva databasen (indexet) eftersom den 
+# genereras lokalt och kan bli väldigt stor.
+db/
+ollama_data/
+*.log
+
+# --- Lokala dokument (RAG-data) ---
+# Ofta vill man inte checka in sina test-PDF:er eller hemlig data
+data/
+
+# --- Docker ---
+.dockerignore
+
+# --- Mac specifikt ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- VS Code ---
+.vscode/
+*.code-workspace
